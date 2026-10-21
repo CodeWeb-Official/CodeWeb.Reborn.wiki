@@ -1,4 +1,4 @@
-<img width="2553" height="1345" alt="image" src="https://github.com/user-attachments/assets/0de64fcd-5bd9-4528-893b-1f630cabb36a" />
+(This is a footer)
 
 
 CodeWeb - write, run, publish
