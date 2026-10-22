@@ -7,4 +7,6 @@ We're back with a new account! The exciting updates without Two-Factor Authentic
 New themes! You can be able to switch themes in Settings. You'll be able to change them later.
 
 
-> Current version: 5.5.9 (Last 5.5 Version)
+> Current version: 5.6.1 (Second version of 5.6)
+
+`print("VERSION 5.6 HAS THE MOST EXCITING FEATURES EVER!")`
